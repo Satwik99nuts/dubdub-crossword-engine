@@ -1,0 +1,13 @@
+.venv/
+.env*
+!.env.example
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/cache/
+tmp/
+check_puzzle.py
+sample_puzzle.json
+*.log
+*.pdf
+!docs/rationale.pdf
