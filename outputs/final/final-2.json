@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2024-07-14",
+  "grid": [
+    "##L#####M",
+    "NDAS#GAZA",
+    "##B#O###C",
+    "##O#L#A#I",
+    "#SUMMER#N",
+    "##R#O#T#T",
+    "######H#Y",
+    "###ADSUAR",
+    "######R#E"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "LABOUR",
+      "clue": "[Jacob / Rees] The former North East Somerset MP lost his seat to ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "From Jacob Rees-Mogg to Jonathan Ashworth: unseated MPs recall best moments",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/14/from-rees-mogg-to-shapps-mps-who-lost-their-seats-recall-best-moments",
+        "published_date": "2024-07-14"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "MACINTYRE",
+      "clue": "Robert ____ seals emotional Scottish Open title in thrilling finale",
+      "topic": "sports",
+      "source": {
+        "title": "Robert MacIntyre seals emotional Scottish Open title in thrilling finale",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/14/scottish-open-golf-robert-macintyre-adam-scott-report",
+        "published_date": "2024-07-14"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "NDAS",
+      "clue": "US financial watchdog urged to investigate ____ at OpenAI",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US financial watchdog urged to investigate NDAs at OpenAI",
+        "url": "https://www.theguardian.com/technology/article/2024/jul/14/us-financial-watchdog-urged-to-investigate-ndas-at-openai",
+        "published_date": "2024-07-14"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "GAZA",
+      "clue": "David Lammy to call for ____ ceasefire in talks with Benjamin Netanyahu",
+      "topic": "current_affairs",
+      "source": {
+        "title": "David Lammy to call for Gaza ceasefire in talks with Benjamin Netanyahu",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/14/david-lammy-to-call-for-gaza-ceasefire-in-talks-with-benjamin-netanyahu-israel",
+        "published_date": "2024-07-14"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "OLMO",
+      "clue": "Dani ____ brings England’s run of heart-stopping moments to a halt",
+      "topic": "sports",
+      "source": {
+        "title": "Dani Olmo brings England’s run of heart-stopping moments to a halt",
+        "url": "https://www.theguardian.com/football/article/2024/jul/14/dani-olmo-brings-englands-run-of-heart-stopping-moments-to-a-halt",
+        "published_date": "2024-07-14"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "ARTHUR",
+      "clue": "[Goldmine] A hundred years ago, the plant scientist ____ Watkins launched a remarkable project.",
+      "topic": "other",
+      "source": {
+        "title": "‘Goldmine’ collection of wheat from 100 years ago may help feed the world, scientists say",
+        "url": "https://www.theguardian.com/science/article/2024/jul/14/goldmine-collection-of-wheat-from-100-years-ago-may-help-feed-the-world-scientists-say",
+        "published_date": "2024-07-14"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "SUMMER",
+      "clue": "‘I sexed it up’: 1970s disco queen Asha Puthli on Warhol, Dali and influencing Donna ____",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I sexed it up’: 1970s disco queen Asha Puthli on Warhol, Dali and influencing Donna Summer",
+        "url": "https://www.theguardian.com/music/article/2024/jul/14/asha-puthli-1970s-pop-jazz-disco-donna-summer-ornette-coleman-space-talk",
+        "published_date": "2024-07-14"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "ADSUAR",
+      "clue": "[Flying / Spanish] “Tonight is a matter of pride for Spain,” said Javier ____, a 21-year-old from Elche.",
+      "topic": "sports",
+      "source": {
+        "title": "Flying the flag: Spanish fans gather in Madrid to cheer team to victory",
+        "url": "https://www.theguardian.com/football/article/2024/jul/14/flying-the-flag-spanish-fans-gather-in-madrid-to-cheer-on-team",
+        "published_date": "2024-07-14"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BATTLE"
+        },
+        {
+          "word": "2D",
+          "guess": "MACINTYRE"
+        },
+        {
+          "word": "3A",
+          "guess": "NDAS"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "5D",
+          "guess": "OLMO"
+        },
+        {
+          "word": "6D",
+          "guess": "SECOND"
+        },
+        {
+          "word": "7A",
+          "guess": "SUMMER"
+        },
+        {
+          "word": "8A",
+          "guess": "ADSUAR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "2D",
+          "guess": "MACINTYRE"
+        },
+        {
+          "word": "3A",
+          "guess": "NDAS"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "5D",
+          "guess": "OLMO"
+        },
+        {
+          "word": "6D",
+          "guess": "MONTHS"
+        },
+        {
+          "word": "7A",
+          "guess": "SUMMER"
+        },
+        {
+          "word": "8A",
+          "guess": "PRETTY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "2D",
+          "guess": "MACINTYRE"
+        },
+        {
+          "word": "3A",
+          "guess": "NDAS"
+        },
+        {
+          "word": "4A",
+          "guess": "GAZA"
+        },
+        {
+          "word": "5D",
+          "guess": "OLMO"
+        },
+        {
+          "word": "6D",
+          "guess": "PHRASE"
+        },
+        {
+          "word": "7A",
+          "guess": "SUMMER"
+        },
+        {
+          "word": "8A",
+          "guess": "LUCKEY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

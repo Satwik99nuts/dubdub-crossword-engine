@@ -1,0 +1,143 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2024-07-10",
+  "snapshot": "b72f98eb49968fb7e543998edb11eed6c93705244f8929d4466fa729bafede09",
+  "config": {
+    "seed": 42,
+    "budget": 3500,
+    "creator": "extractive-v2",
+    "player": "local-context-v1",
+    "model": "",
+    "prompt": "anchor-v1"
+  },
+  "timestamp": "2026-12-31T06:38:12.466367+00:00",
+  "pool": 116,
+  "before": 5,
+  "actual_headlines": 5,
+  "miss_streaks": {
+    "sports_fan": [
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "entertainment_fan": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0
+    ],
+    "current_affairs_fan": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "scores": [
+    6,
+    5,
+    6
+  ],
+  "gave_up": [
+    false,
+    false,
+    false
+  ],
+  "worst": 5,
+  "error": 0,
+  "outcomes": {
+    "1A": {
+      "answer": "LAMPREA",
+      "topic": "entertainment",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "2D": {
+      "answer": "ALCOR",
+      "topic": "other",
+      "headline": false,
+      "results": {
+        "sports_fan": "wrong",
+        "entertainment_fan": "wrong",
+        "current_affairs_fan": "wrong"
+      }
+    },
+    "3D": {
+      "answer": "CABINET",
+      "topic": "current_affairs",
+      "headline": false,
+      "results": {
+        "sports_fan": "wrong",
+        "entertainment_fan": "wrong",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "4D": {
+      "answer": "TEST",
+      "topic": "sports",
+      "headline": false,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "wrong",
+        "current_affairs_fan": "wrong"
+      }
+    },
+    "5D": {
+      "answer": "HILL",
+      "topic": "entertainment",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "6A": {
+      "answer": "OPENAI",
+      "topic": "current_affairs",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "7A": {
+      "answer": "GLEN",
+      "topic": "entertainment",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "8A": {
+      "answer": "WEST",
+      "topic": "sports",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    }
+  }
+}

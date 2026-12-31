@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2024-07-10",
+  "grid": [
+    "#########",
+    "LAMPREA##",
+    "#L######C",
+    "#C#T##H#A",
+    "#OPENAI#B",
+    "#R#S##L#I",
+    "###T#GLEN",
+    "########E",
+    "#####WEST"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "LAMPREA",
+      "clue": "Hebrides Ensemble/____ review – Schoenberg’s Pierrot is pushed to extremes",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hebrides Ensemble/Lamprea review – Schoenberg’s Pierrot is pushed to extremes",
+        "url": "https://www.theguardian.com/music/article/2024/jul/10/spitalfields-festival-hebrides-ensemble-lamprea-review-schoenberg-pierrot",
+        "published_date": "2024-07-10"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "ALCOR",
+      "clue": "____ has 1,400 members and about 230 people already frozen.",
+      "topic": "other",
+      "source": {
+        "title": "You can take it with you! The billionaires freezing themselves for another chance at life – and riches",
+        "url": "https://www.theguardian.com/science/article/2024/jul/10/billionaires-freezing-cryopreservation-riches-lawyers-life",
+        "published_date": "2024-07-10"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "CABINET",
+      "clue": "[Braverman / Badenoch] In a post on X, Badenoch said: “It’s a shame our discussions in Shadow ____ were leaked yesterday.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Braverman hits back at Badenoch over ‘public breakdown’ comments",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/10/almost-half-of-tory-members-wants-party-to-merge-with-reform-poll-reveals",
+        "published_date": "2024-07-10"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "TEST",
+      "clue": "[Gus / Atkinson] Not only was it Atkinson’s ____ debut, it was his first red-ball game at Lord’s.",
+      "topic": "sports",
+      "source": {
+        "title": "‘More than I could have dreamed of’: Gus Atkinson enjoys perfect start",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/10/that-was-a-debut-to-dream-of-admits-gus-atkinson-as-he-puts-england-in-charge",
+        "published_date": "2024-07-10"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "HILL",
+      "clue": "Hip-hop band Cypress ____ makes 1996 Simpsons joke come true",
+      "topic": "entertainment",
+      "source": {
+        "title": "Hip-hop band Cypress Hill makes 1996 Simpsons joke come true",
+        "url": "https://www.theguardian.com/music/article/2024/jul/10/hip-hop-band-cypress-hill-makes-1996-simpsons-joke-come-true-london-symphony-orchestra",
+        "published_date": "2024-07-10"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "OPENAI",
+      "clue": "Microsoft drops observer seat on ____ board amid regulator scrutiny",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft drops observer seat on OpenAI board amid regulator scrutiny",
+        "url": "https://www.theguardian.com/technology/article/2024/jul/10/microsoft-drops-observer-seat-on-openai-board-amid-regulator-scrutiny",
+        "published_date": "2024-07-10"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 6,
+      "answer": "GLEN",
+      "clue": "Twisters review – ____ Powell and Daisy Edgar-Jones find whirlwind romance in weather-hacking 90s sequel",
+      "topic": "entertainment",
+      "source": {
+        "title": "Twisters review – Glen Powell and Daisy Edgar-Jones find whirlwind romance in weather-hacking 90s sequel",
+        "url": "https://www.theguardian.com/film/article/2024/jul/10/twisters-review-sequel",
+        "published_date": "2024-07-10"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "WEST",
+      "clue": "Atkinson’s seven-wicket debut puts England in charge against ____ Indies",
+      "topic": "sports",
+      "source": {
+        "title": "Atkinson’s seven-wicket debut puts England in charge against West Indies",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/10/england-west-indies-first-test-day-one-match-report",
+        "published_date": "2024-07-10"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LAMPREA"
+        },
+        {
+          "word": "2D",
+          "guess": "RISHI"
+        },
+        {
+          "word": "3D",
+          "guess": "BETWEEN"
+        },
+        {
+          "word": "4D",
+          "guess": "TEST"
+        },
+        {
+          "word": "5D",
+          "guess": "HILL"
+        },
+        {
+          "word": "6A",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "7A",
+          "guess": "GLEN"
+        },
+        {
+          "word": "8A",
+          "guess": "WEST"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LAMPREA"
+        },
+        {
+          "word": "2D",
+          "guess": "RISHI"
+        },
+        {
+          "word": "3D",
+          "guess": "PARENTS"
+        },
+        {
+          "word": "4D",
+          "guess": "SHOT"
+        },
+        {
+          "word": "5D",
+          "guess": "HILL"
+        },
+        {
+          "word": "6A",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "7A",
+          "guess": "GLEN"
+        },
+        {
+          "word": "8A",
+          "guess": "WEST"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LAMPREA"
+        },
+        {
+          "word": "2D",
+          "guess": "PARTY"
+        },
+        {
+          "word": "3D",
+          "guess": "CABINET"
+        },
+        {
+          "word": "4D",
+          "guess": "HAVE"
+        },
+        {
+          "word": "5D",
+          "guess": "HILL"
+        },
+        {
+          "word": "6A",
+          "guess": "OPENAI"
+        },
+        {
+          "word": "7A",
+          "guess": "GLEN"
+        },
+        {
+          "word": "8A",
+          "guess": "WEST"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

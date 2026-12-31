@@ -1,0 +1,143 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2024-07-14",
+  "snapshot": "c95b54c6679e57aea3e1f2b7e4686607b8ab04ec619053cc2aaa687affc29467",
+  "config": {
+    "seed": 42,
+    "budget": 3500,
+    "creator": "extractive-v2",
+    "player": "local-context-v1",
+    "model": "",
+    "prompt": "anchor-v1"
+  },
+  "timestamp": "2026-12-31T06:38:29.433471+00:00",
+  "pool": 115,
+  "before": 5,
+  "actual_headlines": 5,
+  "miss_streaks": {
+    "sports_fan": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "entertainment_fan": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "current_affairs_fan": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "scores": [
+    6,
+    5,
+    6
+  ],
+  "gave_up": [
+    false,
+    false,
+    false
+  ],
+  "worst": 5,
+  "error": 0,
+  "outcomes": {
+    "1D": {
+      "answer": "LABOUR",
+      "topic": "current_affairs",
+      "headline": false,
+      "results": {
+        "sports_fan": "wrong",
+        "entertainment_fan": "wrong",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "2D": {
+      "answer": "MACINTYRE",
+      "topic": "sports",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "3A": {
+      "answer": "NDAS",
+      "topic": "current_affairs",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "4A": {
+      "answer": "GAZA",
+      "topic": "current_affairs",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "5D": {
+      "answer": "OLMO",
+      "topic": "sports",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "6D": {
+      "answer": "ARTHUR",
+      "topic": "other",
+      "headline": false,
+      "results": {
+        "sports_fan": "wrong",
+        "entertainment_fan": "wrong",
+        "current_affairs_fan": "wrong"
+      }
+    },
+    "7A": {
+      "answer": "SUMMER",
+      "topic": "entertainment",
+      "headline": true,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "solved",
+        "current_affairs_fan": "solved"
+      }
+    },
+    "8A": {
+      "answer": "ADSUAR",
+      "topic": "sports",
+      "headline": false,
+      "results": {
+        "sports_fan": "solved",
+        "entertainment_fan": "wrong",
+        "current_affairs_fan": "wrong"
+      }
+    }
+  }
+}
