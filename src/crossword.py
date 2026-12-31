@@ -1,6 +1,8 @@
 """Zero-based internal coordinates. Each occupied cell stores (letter, axis mask)."""
 
+import re
 from random import Random
+
 from .candidates import Candidate
 
 AXES = {1: (0, 1), 2: (1, 0)}
@@ -85,7 +87,11 @@ def build(
             pool, key=lambda w: (w.headline != want_headline, topics.count(w.topic))
         )
         for w in ranked:
-            if w.url in urls:
+            if w.url in urls or any(
+                re.search(rf"\b{w.answer}\b", other.clue, re.IGNORECASE)
+                or re.search(rf"\b{other.answer}\b", w.clue, re.IGNORECASE)
+                for other, *_ in chosen
+            ):
                 continue
             for r, c, axis in options(board, w.answer):
                 if budget <= 0 or solutions >= 24:

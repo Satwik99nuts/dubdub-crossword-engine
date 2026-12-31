@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-4",
+  "news_date": "2024-07-04",
+  "grid": [
+    "#########",
+    "#BEIJING#",
+    "T###A####",
+    "A#L#M#A##",
+    "P#ASIAN##",
+    "LIB#E#D##",
+    "O#O###Y##",
+    "W#U######",
+    "##ROMAN##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "BEIJING",
+      "clue": "[China] Volkswagen, which is grappling with falling market share in China, has previously warned of retaliation from ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EU brushes aside risk of China trade war over electric vehicle tariffs",
+        "url": "https://www.theguardian.com/business/article/2024/jul/04/eu-china-electric-vehicle-tariffs-trade-war-risk",
+        "published_date": "2024-07-04"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "JAMIE",
+      "clue": "[Murray] His brother, ____, teared up a little too after they exited the doubles.",
+      "topic": "sports",
+      "source": {
+        "title": "Murray brothers’ doubles loss mattered little on emotional farewell",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/04/andy-jamie-murray-brothers-doubles-loss-farewell-wimbledon",
+        "published_date": "2024-07-04"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "TAPLOW",
+      "clue": "[Anglo / Saxons] At ____, in Buckinghamshire, the remains of a man wearing a Eurasian-style riding jacket was among discoveries.",
+      "topic": "other",
+      "source": {
+        "title": "Anglo-Saxons may have fought in northern Syrian wars, say experts",
+        "url": "https://www.theguardian.com/science/article/2024/jul/04/anglo-saxons-may-have-fought-in-northern-syrian-wars-say-experts",
+        "published_date": "2024-07-04"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "LABOUR",
+      "clue": "Pound holds steady after exit poll predicts ____ landslide victory",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pound holds steady after exit poll predicts Labour landslide victory",
+        "url": "https://www.theguardian.com/business/article/2024/jul/04/pound-holds-steady-after-exit-poll-predicts-labour-landslide-victory",
+        "published_date": "2024-07-04"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "ANDY",
+      "clue": "‘I’m ready to finish’: ____ Murray admits time is right to end tennis career",
+      "topic": "sports",
+      "source": {
+        "title": "‘I’m ready to finish’: Andy Murray admits time is right to end tennis career",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/04/andy-murray-admits-time-right-end-tennis-career-wimbledon",
+        "published_date": "2024-07-04"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "ASIAN",
+      "clue": "[Unicorns / Jason] Instead, she advised, Brits of ____ heritage should embrace the stereotype.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Unicorns star Jason Patel: ‘If you don’t toot your own horn, who else will?’",
+        "url": "https://www.theguardian.com/film/article/2024/jul/04/jason-patel-unicorns-drag-queen-love-story",
+        "published_date": "2024-07-04"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "LIB",
+      "clue": "[Exit / Keir] The SNP won 48 seats and the ____ Dems had just 11.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Exit poll shows Keir Starmer on course for landslide UK election victory",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/04/exit-poll-result-keir-starmer-labour-on-course-to-win-historic-uk-election-victory",
+        "published_date": "2024-07-04"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "ROMAN",
+      "clue": "Archaeological survey detects ____ villas and iron age farmsteads in Shropshire",
+      "topic": "other",
+      "source": {
+        "title": "Archaeological survey detects Roman villas and iron age farmsteads in Shropshire",
+        "url": "https://www.theguardian.com/science/article/2024/jul/04/archaeological-survey-detects-two-roman-villas-farmsteads-shropshire",
+        "published_date": "2024-07-04"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "WATCHED"
+        },
+        {
+          "word": "2D",
+          "guess": "JAMIE"
+        },
+        {
+          "word": "3D",
+          "guess": "FOUGHT"
+        },
+        {
+          "word": "4D",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "5D",
+          "guess": "ANDY"
+        },
+        {
+          "word": "6A",
+          "guess": "WALES"
+        },
+        {
+          "word": "7A",
+          "guess": "DAY"
+        },
+        {
+          "word": "8A",
+          "guess": "ROMAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": "SCREW"
+        },
+        {
+          "word": "3D",
+          "guess": "SPEECH"
+        },
+        {
+          "word": "4D",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "5D",
+          "guess": "ANDY"
+        },
+        {
+          "word": "6A",
+          "guess": "ASIAN"
+        },
+        {
+          "word": "7A",
+          "guess": "PUB"
+        },
+        {
+          "word": "8A",
+          "guess": "ROMAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BEIJING"
+        },
+        {
+          "word": "2D",
+          "guess": "WOULD"
+        },
+        {
+          "word": "3D",
+          "guess": "LONDON"
+        },
+        {
+          "word": "4D",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "5D",
+          "guess": "ANDY"
+        },
+        {
+          "word": "6A",
+          "guess": "CHAOS"
+        },
+        {
+          "word": "7A",
+          "guess": "LIB"
+        },
+        {
+          "word": "8A",
+          "guess": "ROMAN"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

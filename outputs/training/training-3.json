@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "training-3",
+  "news_date": "2024-07-03",
+  "grid": [
+    "##PUCCINI",
+    "####O####",
+    "JACQUOT##",
+    "O###R##M#",
+    "N#BATH#O#",
+    "E#I####R#",
+    "S#LABOUR#",
+    "##L####I#",
+    "##Y####S#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "PUCCINI",
+      "clue": "Edgar review – ____ was right, his biggest flop is a dud",
+      "topic": "entertainment",
+      "source": {
+        "title": "Edgar review – Puccini was right, his biggest flop is a dud",
+        "url": "https://www.theguardian.com/music/article/2024/jul/03/edgar-review-puccini-opera-holland-park",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "COURT",
+      "clue": "[Naomi / Osaka] It was my first time on Centre ____ at Wimbledon, it doesn’t really feel real.",
+      "topic": "sports",
+      "source": {
+        "title": "Naomi Osaka rues swift Wimbledon exit while Coco Gauff marches on",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/03/naomi-osaka-rues-swift-wimbledon-exit-while-coco-gauff-marches-on",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "JACQUOT",
+      "clue": "French prosecutors ask for rape charges against film director Benoît ____",
+      "topic": "entertainment",
+      "source": {
+        "title": "French prosecutors ask for rape charges against film director Benoît Jacquot",
+        "url": "https://www.theguardian.com/film/article/2024/jul/03/french-prosecutors-ask-for-charges-against-film-director-benoit-jacquot",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "JONES",
+      "clue": "[England / Zealand] A 90-run partnership between Sciver-Brunt and ____, though, steadied the ship.",
+      "topic": "sports",
+      "source": {
+        "title": "England edge out New Zealand to complete ODI series whitewash",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/03/england-sink-new-zealand-to-complete-odi-series-whitewash",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "MORRIS",
+      "clue": "[Close] While the bar is high and courts will not order re-runs in general, it is not without precedent, said ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Close election results ‘could be challenged over delayed postal votes’",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/03/close-election-results-could-be-challenged-over-delayed-postal-votes",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "BATH",
+      "clue": "[Joe / Shields] Chelsea are understood to respect ____’s decision, which he has made after more than two decades at Stamford Bridge.",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Shields in frame for senior role as Chelsea overhaul academy structure",
+        "url": "https://www.theguardian.com/football/article/2024/jul/03/joe-shields-in-frame-for-senior-role-as-chelsea-overhaul-academy-structure",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "BILLY",
+      "clue": "‘To be totally the focus of someone, who was really into sex, was fantastic’: Tracey Emin and ____ Childish on their blazing romance",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘To be totally the focus of someone, who was really into sex, was fantastic’: Tracey Emin and Billy Childish on their blazing romance",
+        "url": "https://www.theguardian.com/music/article/2024/jul/03/tracey-emin-billy-childish-romance-biography",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "LABOUR",
+      "clue": "The Sun backs ____ on eve of election as Times also offers cautious support",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The Sun backs Labour on eve of election as Times also offers cautious support",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/03/the-sun-support-labour-general-election",
+        "published_date": "2024-07-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PUCCINI"
+        },
+        {
+          "word": "2D",
+          "guess": "COURT"
+        },
+        {
+          "word": "3A",
+          "guess": "JACQUOT"
+        },
+        {
+          "word": "3D",
+          "guess": "JONES"
+        },
+        {
+          "word": "4D",
+          "guess": "PLAYER"
+        },
+        {
+          "word": "5A",
+          "guess": "BATH"
+        },
+        {
+          "word": "5D",
+          "guess": "BILLY"
+        },
+        {
+          "word": "6A",
+          "guess": "LABOUR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PUCCINI"
+        },
+        {
+          "word": "2D",
+          "guess": "SPEAK"
+        },
+        {
+          "word": "3A",
+          "guess": "JACQUOT"
+        },
+        {
+          "word": "3D",
+          "guess": "JULIA"
+        },
+        {
+          "word": "4D",
+          "guess": "PRETTY"
+        },
+        {
+          "word": "5A",
+          "guess": "WALL"
+        },
+        {
+          "word": "5D",
+          "guess": "BILLY"
+        },
+        {
+          "word": "6A",
+          "guess": "LABOUR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PUCCINI"
+        },
+        {
+          "word": "2D",
+          "guess": "BOARD"
+        },
+        {
+          "word": "3A",
+          "guess": "JACQUOT"
+        },
+        {
+          "word": "3D",
+          "guess": "NAILS"
+        },
+        {
+          "word": "4D",
+          "guess": "MORRIS"
+        },
+        {
+          "word": "5A",
+          "guess": "POST"
+        },
+        {
+          "word": "5D",
+          "guess": "BILLY"
+        },
+        {
+          "word": "6A",
+          "guess": "LABOUR"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

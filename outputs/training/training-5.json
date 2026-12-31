@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "training-5",
+  "news_date": "2024-07-05",
+  "grid": [
+    "###T#####",
+    "###A#W#F#",
+    "##INSIDE#",
+    "#####G#D#",
+    "##ORLA###",
+    "#####NOEL",
+    "#######U#",
+    "#######R#",
+    "##SANKYO#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "TAN",
+      "clue": "[Shops / Labour] Kien ____, a senior retail adviser at PwC, said: “I wouldn’t be surprised if there was a bit of a boost.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Shops and restaurants hope for ‘halo’ effect of Labour win and big weekend of sport",
+        "url": "https://www.theguardian.com/business/article/2024/jul/05/shops-and-restaurants-hope-for-halo-effect-of-labour-win-and-big-weekend-of-sport",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "WIGAN",
+      "clue": "Bevan French double gives ____ victory in dazzling derby against Leigh",
+      "topic": "sports",
+      "source": {
+        "title": "Bevan French double gives Wigan victory in dazzling derby against Leigh",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/05/wigan-leigh-super-league-rugby-league-match-report",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "FED",
+      "clue": "Last month, officials at the ____ kept rates at a two-decade high of around 5.3%, where it has been for nearly a year.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US economy adds 206,000 June jobs as labor market cools slightly",
+        "url": "https://www.theguardian.com/business/article/2024/jul/05/us-economy-jobs-labor-market",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "INSIDE",
+      "clue": "‘Beyond marketing, beyond explanation’: how ____ Out and Despicable Me saved the summer",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Beyond marketing, beyond explanation’: how Inside Out and Despicable Me saved the summer",
+        "url": "https://www.theguardian.com/film/article/2024/jul/05/beyond-marketing-beyond-expectation-how-inside-out-and-despicable-me-saved-the-summer",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "ORLA",
+      "clue": "[Babbling] Some, like ____, have advanced mastery of the intonation and music of language before they can articulate words.",
+      "topic": "other",
+      "source": {
+        "title": "Babbling scouse youngster shows babies can have accents, say scientists",
+        "url": "https://www.theguardian.com/science/article/2024/jul/05/babbling-scouse-youngster-shows-babies-can-have-accents-say-scientists",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "NOEL",
+      "clue": "____ Gallagher says Glastonbury is ‘a bit woke now’ and criticises political musicians",
+      "topic": "entertainment",
+      "source": {
+        "title": "Noel Gallagher says Glastonbury is ‘a bit woke now’ and criticises political musicians",
+        "url": "https://www.theguardian.com/music/article/2024/jul/05/noel-gallagher-oasis-glastonbury-is-woke-political-musicians",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "EURO",
+      "clue": "England and Germany fans clash in Düsseldorf after hosts’ ____ 2024 exit",
+      "topic": "sports",
+      "source": {
+        "title": "England and Germany fans clash in Düsseldorf after hosts’ Euro 2024 exit",
+        "url": "https://www.theguardian.com/football/article/2024/jul/05/england-germany-fans-dusseldorf-euro-2024",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SANKYO",
+      "clue": "[Akira / Endo] In the 60s Endo was working for the Japanese pharmaceutical company ____ in Tokyo.",
+      "topic": "other",
+      "source": {
+        "title": "Akira Endo obituary",
+        "url": "https://www.theguardian.com/science/2024/jul/05/akira-endo-obituary",
+        "published_date": "2024-07-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TOO"
+        },
+        {
+          "word": "2D",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "3D",
+          "guess": "GAP"
+        },
+        {
+          "word": "4A",
+          "guess": "INSIDE"
+        },
+        {
+          "word": "5A",
+          "guess": "HAND"
+        },
+        {
+          "word": "6A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "7D",
+          "guess": "EURO"
+        },
+        {
+          "word": "8A",
+          "guess": "STANDS"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "WON"
+        },
+        {
+          "word": "2D",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "3D",
+          "guess": "TOP"
+        },
+        {
+          "word": "4A",
+          "guess": "INSIDE"
+        },
+        {
+          "word": "5A",
+          "guess": "ONLY"
+        },
+        {
+          "word": "6A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "7D",
+          "guess": "EURO"
+        },
+        {
+          "word": "8A",
+          "guess": "AZENHA"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "TAN"
+        },
+        {
+          "word": "2D",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "3D",
+          "guess": "FED"
+        },
+        {
+          "word": "4A",
+          "guess": "INSIDE"
+        },
+        {
+          "word": "5A",
+          "guess": "MUST"
+        },
+        {
+          "word": "6A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "7D",
+          "guess": "EURO"
+        },
+        {
+          "word": "8A",
+          "guess": "GROWTH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "training-2",
+  "news_date": "2024-07-02",
+  "grid": [
+    "#########",
+    "#########",
+    "##EVS####",
+    "#D#I##F#B",
+    "#RENDER#U",
+    "#A#C##A#R",
+    "#P#E##N#T",
+    "#E##GAKPO",
+    "FRED####N"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "EVS",
+      "clue": "[Ford / Americans] These huge, enormous ____ are never going to make money: the battery is $50,000, even with low-nickel, LFP chemistry.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ford chief says Americans need to fall ‘back in love’ with smaller cars",
+        "url": "https://www.theguardian.com/business/article/2024/jul/02/ford-jim-farley-smaller-cars",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "VINCE",
+      "clue": "Dale ____ sues Guido Fawkes owner for libel over Hamas claims",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Dale Vince sues Guido Fawkes owner for libel over Hamas claims",
+        "url": "https://www.theguardian.com/business/article/2024/jul/02/dale-vince-sues-guido-fawkes-owner-over-false-hamas-claims",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "DRAPER",
+      "clue": "Jack ____ sets sights on being ‘great like Murray’ after blowing hot and cold",
+      "topic": "sports",
+      "source": {
+        "title": "Jack Draper sets sights on being ‘great like Murray’ after blowing hot and cold",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/02/jack-draper-blows-hot-and-cold-in-wimbledon-epic-to-set-up-norrie-clash",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "FRANK",
+      "clue": "[Ants] ____ said at first it was counterintuitive that amputations were not also beneficial for lower leg wounds.",
+      "topic": "other",
+      "source": {
+        "title": "Ants can carry out life-saving amputations on injured nest mates, study shows",
+        "url": "https://www.theguardian.com/science/article/2024/jul/02/ants-emergency-amputations-injured-nest-mates-study",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "BURTON",
+      "clue": "Tim ____’s Beetlejuice Beetlejuice to open Venice film festival",
+      "topic": "entertainment",
+      "source": {
+        "title": "Tim Burton’s Beetlejuice Beetlejuice to open Venice film festival",
+        "url": "https://www.theguardian.com/film/article/2024/jul/02/tim-burton-beetlejuice-beetlejuice-open-venice-film-festival",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "RENDER",
+      "clue": "[Killer / Mike] “There was some confusion around which door my team and I should enter,” ____ said after his arrest.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Killer Mike will not face charges after Grammys arrest",
+        "url": "https://www.theguardian.com/music/article/2024/jul/02/killer-mike-will-not-face-charges-after-grammys-arrest",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "GAKPO",
+      "clue": "[Ronald / Koeman] “Even today the start was difficult but finally we found our positions and we scored a first great goal by ____.",
+      "topic": "sports",
+      "source": {
+        "title": "Ronald Koeman warns Netherlands must keep level to reach Euro 2024 final",
+        "url": "https://www.theguardian.com/football/article/2024/jul/02/ronald-koeman-the-netherlands-romania-euro-2024-football",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "FRED",
+      "clue": "Sleaford Mods, the 1975, ____ Again: the songs that sum up each year of Tory government",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sleaford Mods, the 1975, Fred Again: the songs that sum up each year of Tory government",
+        "url": "https://www.theguardian.com/music/article/2024/jul/02/sleaford-mods-the-1975-fred-again-the-songs-that-sum-up-each-year-of-tory-government",
+        "published_date": "2024-07-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHE"
+        },
+        {
+          "word": "2D",
+          "guess": "VINCE"
+        },
+        {
+          "word": "3D",
+          "guess": "DRAPER"
+        },
+        {
+          "word": "4D",
+          "guess": "FRONT"
+        },
+        {
+          "word": "5D",
+          "guess": "BURTON"
+        },
+        {
+          "word": "6A",
+          "guess": "KOEMAN"
+        },
+        {
+          "word": "7A",
+          "guess": "GAKPO"
+        },
+        {
+          "word": "8A",
+          "guess": "FRED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "AND"
+        },
+        {
+          "word": "2D",
+          "guess": "VINCE"
+        },
+        {
+          "word": "3D",
+          "guess": "DRAPER"
+        },
+        {
+          "word": "4D",
+          "guess": "DEBUT"
+        },
+        {
+          "word": "5D",
+          "guess": "BURTON"
+        },
+        {
+          "word": "6A",
+          "guess": "RENDER"
+        },
+        {
+          "word": "7A",
+          "guess": "MEANS"
+        },
+        {
+          "word": "8A",
+          "guess": "FRED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "EVS"
+        },
+        {
+          "word": "2D",
+          "guess": "VINCE"
+        },
+        {
+          "word": "3D",
+          "guess": "DRAPER"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "5D",
+          "guess": "BURTON"
+        },
+        {
+          "word": "6A",
+          "guess": "FARLEY"
+        },
+        {
+          "word": "7A",
+          "guess": "THING"
+        },
+        {
+          "word": "8A",
+          "guess": "FRED"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

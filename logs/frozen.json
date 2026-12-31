@@ -1,0 +1,12 @@
+{
+  "goal": 5,
+  "config": {
+    "seed": 42,
+    "budget": 3500,
+    "creator": "extractive-v2",
+    "player": "local-context-v1",
+    "model": "",
+    "prompt": "anchor-v1"
+  },
+  "split": "2907b8c95bb45584b0b616d4c8d91feabf11c6c83da2fdfb3e6e2e103fa87031"
+}

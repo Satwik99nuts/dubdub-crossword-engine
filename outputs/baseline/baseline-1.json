@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2024-07-01",
+  "grid": [
+    "#########",
+    "####B####",
+    "###KOLO##",
+    "####R#B##",
+    "##STEEL##",
+    "N#W#A#A##",
+    "BFI#L#K##",
+    "A#F#I####",
+    "##T#STOCK"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "BOREALIS",
+      "clue": "Starwatch: A 2,600-year wait to see T Coronae ____ explosion",
+      "topic": "other",
+      "source": {
+        "title": "Starwatch: A 2,600-year wait to see T Coronae Borealis explosion",
+        "url": "https://www.theguardian.com/science/article/2024/jul/01/starwatch-a-2600-year-wait-to-see-t-coronae-borealis-explosion",
+        "published_date": "2024-07-01"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "KOLO",
+      "clue": "Randal ____ Muani makes statement as far-right threat rises in France",
+      "topic": "sports",
+      "source": {
+        "title": "Randal Kolo Muani makes statement as far-right threat rises in France",
+        "url": "https://www.theguardian.com/football/article/2024/jul/01/randal-kolo-muani-makes-statement-as-victory-for-far-right-nears-in-france",
+        "published_date": "2024-07-01"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "OBLAK",
+      "clue": "[Portugal / Ronaldo] Jan ____ made an emphatic save to deny Ronaldo earning the lead on 105 minutes after Diogo Jota was upended.",
+      "topic": "sports",
+      "source": {
+        "title": "Portugal and Ronaldo save face as Costa’s shootout heroics sink Slovenia",
+        "url": "https://www.theguardian.com/football/article/2024/jul/01/portugal-slovenia-euro-2024-last-16-match-report",
+        "published_date": "2024-07-01"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "STEEL",
+      "clue": "[Tata / Port] On Monday, however, Tata ____ said it had received written confirmation that industrial action would not go ahead.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata cancels early closure of Port Talbot furnaces after Unite calls off strike",
+        "url": "https://www.theguardian.com/business/article/2024/jul/01/port-talbot-steelworks-unite-union-calls-off-strike-fresh-talks",
+        "published_date": "2024-07-01"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "SWIFT",
+      "clue": "Taylor ____ clothes to be displayed at free V&A show this summer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Taylor Swift clothes to be displayed at free V&A show this summer",
+        "url": "https://www.theguardian.com/music/article/2024/jul/01/taylor-swift-clothes-free-v-and-a-show-london",
+        "published_date": "2024-07-01"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "NBA",
+      "clue": "[Klay / Thompson] The 34-year-old won four ____ titles with the Warriors and was an All-Star on five occasions.",
+      "topic": "sports",
+      "source": {
+        "title": "Klay Thompson to end sparkling Warriors career and join Mavericks on $50m contract",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/01/klay-thompson-to-end-sparkling-warriors-career-and-join-mavericks-on-50m-contract",
+        "published_date": "2024-07-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BFI",
+      "clue": "[Steve / McQueen] The ____ London film festival will run from 9 to 20 October.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Steve McQueen’s Blitz to open the London film festival",
+        "url": "https://www.theguardian.com/film/article/2024/jul/01/steve-mcqueens-blitz-to-open-the-london-film-festival",
+        "published_date": "2024-07-01"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "STOCK",
+      "clue": "[Chewy / Roaring] Chewy reversed all its gains and entered the red shortly after the New York ____ Exchange opened on Monday.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Chewy shares stage short-lived rally as filing reveals ‘Roaring Kitty’ takes stake",
+        "url": "https://www.theguardian.com/business/article/2024/jul/01/roaring-kitty-keith-gill-chewy-stock",
+        "published_date": "2024-07-01"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BOREALIS"
+        },
+        {
+          "word": "2A",
+          "guess": "KOLO"
+        },
+        {
+          "word": "3D",
+          "guess": "OBLAK"
+        },
+        {
+          "word": "4A",
+          "guess": "CLEAR"
+        },
+        {
+          "word": "4D",
+          "guess": "SWIFT"
+        },
+        {
+          "word": "5D",
+          "guess": "NBA"
+        },
+        {
+          "word": "6A",
+          "guess": "AND"
+        },
+        {
+          "word": "7A",
+          "guess": "WHICH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BOREALIS"
+        },
+        {
+          "word": "2A",
+          "guess": "KOLO"
+        },
+        {
+          "word": "3D",
+          "guess": "COSTA"
+        },
+        {
+          "word": "4A",
+          "guess": "ABOUT"
+        },
+        {
+          "word": "4D",
+          "guess": "SWIFT"
+        },
+        {
+          "word": "5D",
+          "guess": "NEW"
+        },
+        {
+          "word": "6A",
+          "guess": "BFI"
+        },
+        {
+          "word": "7A",
+          "guess": "STATE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BOREALIS"
+        },
+        {
+          "word": "2A",
+          "guess": "KOLO"
+        },
+        {
+          "word": "3D",
+          "guess": "THERE"
+        },
+        {
+          "word": "4A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "4D",
+          "guess": "SWIFT"
+        },
+        {
+          "word": "5D",
+          "guess": "NOW"
+        },
+        {
+          "word": "6A",
+          "guess": "DAY"
+        },
+        {
+          "word": "7A",
+          "guess": "STOCK"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

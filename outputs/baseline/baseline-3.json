@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2024-07-03",
+  "grid": [
+    "####SHEIN",
+    "######U##",
+    "#LABOUR##",
+    "####A#O##",
+    "##BATH##J",
+    "##I#E###O",
+    "##L#NAION",
+    "##L#####E",
+    "##Y#####S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "SHEIN",
+      "clue": "EU plan to impose import duty on cheap goods could dent ____ and Temu",
+      "topic": "current_affairs",
+      "source": {
+        "title": "EU plan to impose import duty on cheap goods could dent Shein and Temu",
+        "url": "https://www.theguardian.com/business/article/2024/jul/03/eu-plan-to-impose-import-duty-on-cheap-goods-could-dent-shein-and-temu",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "EURO",
+      "clue": "[Focused / Toney] At ____ 2024, there have been suggestions that no task in football is more thankless than having to be Harry Kane’s back-up.",
+      "topic": "sports",
+      "source": {
+        "title": "‘Focused’ Toney ready to play his part as England prepare for Swiss",
+        "url": "https://www.theguardian.com/football/article/2024/jul/03/focused-toney-ready-to-play-his-part-as-england-prepare-for-swiss",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "LABOUR",
+      "clue": "The Sun backs ____ on eve of election as Times also offers cautious support",
+      "topic": "current_affairs",
+      "source": {
+        "title": "The Sun backs Labour on eve of election as Times also offers cautious support",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/03/the-sun-support-labour-general-election",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "OATEN",
+      "clue": "[Close] In 1997, there was a re-run in Winchester when the Liberal Democrat Mark ____ won with a majority of just two votes.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Close election results ‘could be challenged over delayed postal votes’",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/03/close-election-results-could-be-challenged-over-delayed-postal-votes",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "BATH",
+      "clue": "[Joe / Shields] Chelsea are understood to respect ____’s decision, which he has made after more than two decades at Stamford Bridge.",
+      "topic": "sports",
+      "source": {
+        "title": "Joe Shields in frame for senior role as Chelsea overhaul academy structure",
+        "url": "https://www.theguardian.com/football/article/2024/jul/03/joe-shields-in-frame-for-senior-role-as-chelsea-overhaul-academy-structure",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "BILLY",
+      "clue": "‘To be totally the focus of someone, who was really into sex, was fantastic’: Tracey Emin and ____ Childish on their blazing romance",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘To be totally the focus of someone, who was really into sex, was fantastic’: Tracey Emin and Billy Childish on their blazing romance",
+        "url": "https://www.theguardian.com/music/article/2024/jul/03/tracey-emin-billy-childish-romance-biography",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "JONES",
+      "clue": "[England / Zealand] A 90-run partnership between Sciver-Brunt and ____, though, steadied the ship.",
+      "topic": "sports",
+      "source": {
+        "title": "England edge out New Zealand to complete ODI series whitewash",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/03/england-sink-new-zealand-to-complete-odi-series-whitewash",
+        "published_date": "2024-07-03"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "NAION",
+      "clue": "[Weight] ____ is a disorder in which the arteries which supply blood to the optic nerve in the eye become blocked.",
+      "topic": "other",
+      "source": {
+        "title": "Weight-loss jabs may be linked to condition that can cause blindness, study finds",
+        "url": "https://www.theguardian.com/science/article/2024/jul/03/study-possible-link-weight-loss-jabs-wegovy-ozempic-and-naion-condition-blindness",
+        "published_date": "2024-07-03"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHEIN"
+        },
+        {
+          "word": "2D",
+          "guess": "EURO"
+        },
+        {
+          "word": "3A",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "TOUGH"
+        },
+        {
+          "word": "5A",
+          "guess": "BATH"
+        },
+        {
+          "word": "5D",
+          "guess": "BILLY"
+        },
+        {
+          "word": "6D",
+          "guess": "JONES"
+        },
+        {
+          "word": "7A",
+          "guess": "TODAY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHEIN"
+        },
+        {
+          "word": "2D",
+          "guess": "PLAY"
+        },
+        {
+          "word": "3A",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "THERE"
+        },
+        {
+          "word": "5A",
+          "guess": "WALL"
+        },
+        {
+          "word": "5D",
+          "guess": "BILLY"
+        },
+        {
+          "word": "6D",
+          "guess": "JULIA"
+        },
+        {
+          "word": "7A",
+          "guess": "THERE"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SHEIN"
+        },
+        {
+          "word": "2D",
+          "guess": "PLAY"
+        },
+        {
+          "word": "3A",
+          "guess": "LABOUR"
+        },
+        {
+          "word": "4D",
+          "guess": "OATEN"
+        },
+        {
+          "word": "5A",
+          "guess": "POST"
+        },
+        {
+          "word": "5D",
+          "guess": "BILLY"
+        },
+        {
+          "word": "6D",
+          "guess": "NAILS"
+        },
+        {
+          "word": "7A",
+          "guess": "PARTY"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

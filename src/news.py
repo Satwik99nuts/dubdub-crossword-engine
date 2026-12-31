@@ -5,7 +5,7 @@ import json
 import re
 import time
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timezone
+from datetime import UTC, date, datetime, timezone
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
@@ -61,7 +61,20 @@ def fetch(url):
 
 def archive_path(day):
     d = date.fromisoformat(day)
-    month = "jan feb mar apr may jun jul aug sep oct nov dec".split()[d.month - 1]
+    month = [
+        "jan",
+        "feb",
+        "mar",
+        "apr",
+        "may",
+        "jun",
+        "jul",
+        "aug",
+        "sep",
+        "oct",
+        "nov",
+        "dec",
+    ][d.month - 1]
     return f"{d.year}/{month}/{d.day:02}"
 
 
@@ -89,7 +102,7 @@ def extract(page, url, day):
         stamp = datetime.fromisoformat(meta["content"])
     except (KeyError, ValueError):
         return
-    if not stamp.tzinfo or stamp.astimezone(timezone.utc).date().isoformat() != day:
+    if not stamp.tzinfo or stamp.astimezone(UTC).date().isoformat() != day:
         return
     paragraphs = page.select(
         '#maincontent p, [data-gu-name="body"] p, [itemprop="articleBody"] p'
@@ -107,16 +120,16 @@ def extract(page, url, day):
     body = clean(body)
     if len(body) < 500:
         return
-    return dict(
-        url=url,
-        id=digest(url)[:16],
-        title=title.get_text().strip(),
-        topic=SECTIONS[urlsplit(url).path.split("/")[1]],
-        published_date=day,
-        published_at=meta["content"],
-        body=body,
-        retrieved=datetime.now(timezone.utc).isoformat(),
-    )
+    return {
+        "url": url,
+        "id": digest(url)[:16],
+        "title": title.get_text().strip(),
+        "topic": SECTIONS[urlsplit(url).path.split("/")[1]],
+        "published_date": day,
+        "published_at": meta["content"],
+        "body": body,
+        "retrieved": datetime.now(UTC).isoformat(),
+    }
 
 
 def clean(body):
@@ -140,12 +153,14 @@ def identity(article):
 
 
 def snapshot(day):
-    if date.fromisoformat(day) > datetime.now(timezone.utc).date():
+    if date.fromisoformat(day) > datetime.now(UTC).date():
         raise ValueError("Future news unavailable: " + day)
     cache = CACHE / f"{day}.json"
     manifest = MANIFEST / f"{day}.json"
     expected = read(manifest) if manifest.exists() else None
     if cache.exists():
+        if not expected:
+            raise ValueError("Missing trusted snapshot manifest")
         articles = read(cache)
     else:
         with ThreadPoolExecutor(max_workers=4) as pool:

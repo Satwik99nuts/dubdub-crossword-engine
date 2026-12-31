@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-5",
+  "news_date": "2024-07-05",
+  "grid": [
+    "###P####L",
+    "###I#WOOD",
+    "###X#I##L",
+    "###A#G###",
+    "##ORLA##B",
+    "#####NOEL",
+    "########A",
+    "########I",
+    "###SINNER"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "PIXAR",
+      "clue": "[Beyond / Inside] Last week, ____’s latest became the fastest film ever to make a billion dollars worldwide – in just 19 days.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Beyond marketing, beyond explanation’: how Inside Out and Despicable Me saved the summer",
+        "url": "https://www.theguardian.com/film/article/2024/jul/05/beyond-marketing-beyond-expectation-how-inside-out-and-despicable-me-saved-the-summer",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "LDL",
+      "clue": "[Akira / Endo] Known as “bad” cholesterol, ____ cholesterol narrows the arteries, raising the likelihood of a heart attack or stroke.",
+      "topic": "other",
+      "source": {
+        "title": "Akira Endo obituary",
+        "url": "https://www.theguardian.com/science/2024/jul/05/akira-endo-obituary",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "WOOD",
+      "clue": "[Scott / Parker] Southampton have signed the central defender Nathan ____ from Swansea.",
+      "topic": "sports",
+      "source": {
+        "title": "Scott Parker returns to management with Burnley on three-year contract",
+        "url": "https://www.theguardian.com/football/article/2024/jul/05/scott-parker-returns-to-management-with-burnley-on-three-year-contract",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "WIGAN",
+      "clue": "Bevan French double gives ____ victory in dazzling derby against Leigh",
+      "topic": "sports",
+      "source": {
+        "title": "Bevan French double gives Wigan victory in dazzling derby against Leigh",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/05/wigan-leigh-super-league-rugby-league-match-report",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "ORLA",
+      "clue": "[Babbling] Some, like ____, have advanced mastery of the intonation and music of language before they can articulate words.",
+      "topic": "other",
+      "source": {
+        "title": "Babbling scouse youngster shows babies can have accents, say scientists",
+        "url": "https://www.theguardian.com/science/article/2024/jul/05/babbling-scouse-youngster-shows-babies-can-have-accents-say-scientists",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "BLAIR",
+      "clue": "[Labour] A teenage mother who left school at 16, Rayner is often described as the John Prescott to Starmer’s Tony ____.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Who is in the new Labour cabinet?",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/05/who-are-the-new-labour-cabinet",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "NOEL",
+      "clue": "____ Gallagher says Glastonbury is ‘a bit woke now’ and criticises political musicians",
+      "topic": "entertainment",
+      "source": {
+        "title": "Noel Gallagher says Glastonbury is ‘a bit woke now’ and criticises political musicians",
+        "url": "https://www.theguardian.com/music/article/2024/jul/05/noel-gallagher-oasis-glastonbury-is-woke-political-musicians",
+        "published_date": "2024-07-05"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "SINNER",
+      "clue": "Jannik ____ races past Kecmanovic after ‘making friends with the grass’",
+      "topic": "sports",
+      "source": {
+        "title": "Jannik Sinner races past Kecmanovic after ‘making friends with the grass’",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/05/jannik-sinner-marches-past-kecmanovic-after-making-friends-with-the-grass-tennis-wimbledon",
+        "published_date": "2024-07-05"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "THERE"
+        },
+        {
+          "word": "2D",
+          "guess": "MAN"
+        },
+        {
+          "word": "3A",
+          "guess": "WOOD"
+        },
+        {
+          "word": "3D",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "4A",
+          "guess": "HAND"
+        },
+        {
+          "word": "5D",
+          "guess": "BREAK"
+        },
+        {
+          "word": "6A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "7A",
+          "guess": "SINNER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PIXAR"
+        },
+        {
+          "word": "2D",
+          "guess": "FOR"
+        },
+        {
+          "word": "3A",
+          "guess": "YEAR"
+        },
+        {
+          "word": "3D",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "4A",
+          "guess": "ONLY"
+        },
+        {
+          "word": "5D",
+          "guess": "THREE"
+        },
+        {
+          "word": "6A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "7A",
+          "guess": "SINNER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "HAMAS"
+        },
+        {
+          "word": "2D",
+          "guess": "FOR"
+        },
+        {
+          "word": "3A",
+          "guess": "DATA"
+        },
+        {
+          "word": "3D",
+          "guess": "WIGAN"
+        },
+        {
+          "word": "4A",
+          "guess": "MUST"
+        },
+        {
+          "word": "5D",
+          "guess": "BLAIR"
+        },
+        {
+          "word": "6A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "7A",
+          "guess": "SINNER"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

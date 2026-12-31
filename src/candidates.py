@@ -20,7 +20,7 @@ class Candidate:
 
 
 def mask(sentence, answer):
-    clue = re.sub(rf"\b{answer}\b", "____", sentence, flags=re.I)
+    clue = re.sub(rf"\b{answer}\b", "____", sentence, flags=re.IGNORECASE)
     if clue.count("____") == 1 and answer not in re.sub("[^A-Z]", "", clue.upper()):
         return clue
 
@@ -40,17 +40,44 @@ def candidates(articles):
             for match in re.finditer(r"(?<![\w-])[A-Za-z]{3,9}(?![\w-])", line):
                 token = match.group()
                 answer = token.upper()
-                if answer in STOP or token.endswith("'s"):
+                if answer in STOP or answer in {
+                    "MPS",
+                    "HITS",
+                    "FELT",
+                    "THEIR",
+                    "ITSELF",
+                    "EUROPEAN",
+                    "THIS",
+                    "THERE",
+                    "THEN",
+                    "THOUGH",
+                    "ALMOST",
+                    "LATER",
+                }:
                     continue
                 named = token[0].isupper() and (match.start() > 0 or token.isupper())
-                mentions = len(re.findall(rf"\b{token}\b", body, re.I))
-                if not named and (index or mentions < 2):
+                mentions = len(re.findall(rf"\b{token}\b", body, re.IGNORECASE))
+                if not named and not (
+                    token.istitle() and mentions >= 2 and token in body
+                ):
                     continue
-                if index and (mentions < 2 or re.search(rf"\b{token}\b", title, re.I)):
+                if index and (
+                    mentions < 2 or re.search(rf"\b{token}\b", title, re.IGNORECASE)
+                ):
                     continue
                 clue = mask(line, answer)
                 if not clue:
                     continue
+                if index:
+                    # Supply a short headline anchor for otherwise ambiguous quotations.
+                    names = re.findall(r"\b[A-Z][A-Za-z]{2,}\b", title)
+                    tags = list(
+                        dict.fromkeys(n for n in names if n.upper() not in STOP)
+                    )
+                    if tags:
+                        clue = f"[{' / '.join(tags[:2])}] {clue}"
+                    if answer in re.sub("[^A-Z]", "", clue.upper()):
+                        continue
                 quality = 3 * int(named) + min(mentions, 5) + int(4 <= len(token) <= 7)
                 item = Candidate(
                     answer, a["topic"], a["url"], not index, line, clue, quality

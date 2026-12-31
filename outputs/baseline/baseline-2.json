@@ -1,0 +1,236 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2024-07-02",
+  "grid": [
+    "BREXIT###",
+    "B#V##O###",
+    "C#S#FRANK",
+    "#D###I###",
+    "#RENDER##",
+    "#A###S###",
+    "#P#######",
+    "#ENGLAND#",
+    "#R#######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "BREXIT",
+      "clue": "[Sleaford / Mods] The barriers to movement thrown up by ____ have made touring in Europe logistically complicated and punishingly expensive.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sleaford Mods, the 1975, Fred Again: the songs that sum up each year of Tory government",
+        "url": "https://www.theguardian.com/music/article/2024/jul/02/sleaford-mods-the-1975-fred-again-the-songs-that-sum-up-each-year-of-tory-government",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BBC",
+      "clue": "‘A younger generation has grabbed it’: ____ pips composer on his tune’s Glastonbury remix",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘A younger generation has grabbed it’: BBC pips composer on his tune’s Glastonbury remix",
+        "url": "https://www.theguardian.com/music/article/2024/jul/02/newsreader-ros-atkins-turns-bbc-pips-into-glastonbury-hit",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "EVS",
+      "clue": "[Ford / Americans] These huge, enormous ____ are never going to make money: the battery is $50,000, even with low-nickel, LFP chemistry.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ford chief says Americans need to fall ‘back in love’ with smaller cars",
+        "url": "https://www.theguardian.com/business/article/2024/jul/02/ford-jim-farley-smaller-cars",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "TORIES",
+      "clue": "[Johnson / Sunak] Six weeks is what it would take for the ____ to lose their minds completely.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Johnson appears on campaign trail at last – to dance on Sunak’s grave",
+        "url": "https://www.theguardian.com/politics/article/2024/jul/02/johnson-appears-on-campaign-trail-at-last-to-dance-on-sunaks-grave",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 5,
+      "answer": "FRANK",
+      "clue": "[Ants] ____ said at first it was counterintuitive that amputations were not also beneficial for lower leg wounds.",
+      "topic": "other",
+      "source": {
+        "title": "Ants can carry out life-saving amputations on injured nest mates, study shows",
+        "url": "https://www.theguardian.com/science/article/2024/jul/02/ants-emergency-amputations-injured-nest-mates-study",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "DRAPER",
+      "clue": "Jack ____ sets sights on being ‘great like Murray’ after blowing hot and cold",
+      "topic": "sports",
+      "source": {
+        "title": "Jack Draper sets sights on being ‘great like Murray’ after blowing hot and cold",
+        "url": "https://www.theguardian.com/sport/article/2024/jul/02/jack-draper-blows-hot-and-cold-in-wimbledon-epic-to-set-up-norrie-clash",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "RENDER",
+      "clue": "[Killer / Mike] “There was some confusion around which door my team and I should enter,” ____ said after his arrest.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Killer Mike will not face charges after Grammys arrest",
+        "url": "https://www.theguardian.com/music/article/2024/jul/02/killer-mike-will-not-face-charges-after-grammys-arrest",
+        "published_date": "2024-07-02"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "ENGLAND",
+      "clue": "Bellingham’s overload of alpha energy is part of ____’s Euros instability",
+      "topic": "sports",
+      "source": {
+        "title": "Bellingham’s overload of alpha energy is part of England’s Euros instability",
+        "url": "https://www.theguardian.com/football/article/2024/jul/02/jude-bellingham-part-england-euro-2024-instability-gareth-southgate",
+        "published_date": "2024-07-02"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "PEOPLE"
+        },
+        {
+          "word": "1D",
+          "guess": "BBC"
+        },
+        {
+          "word": "2D",
+          "guess": "SHE"
+        },
+        {
+          "word": "3D",
+          "guess": "FUTURE"
+        },
+        {
+          "word": "4A",
+          "guess": "FRONT"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BREXIT"
+        },
+        {
+          "word": "1D",
+          "guess": "BBC"
+        },
+        {
+          "word": "2D",
+          "guess": "AND"
+        },
+        {
+          "word": "3D",
+          "guess": "GENDER"
+        },
+        {
+          "word": "4A",
+          "guess": "DEBUT"
+        },
+        {
+          "word": "5D",
+          "guess": "DRAPER"
+        },
+        {
+          "word": "6A",
+          "guess": "RENDER"
+        },
+        {
+          "word": "7A",
+          "guess": "ENGLAND"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "NEARLY"
+        },
+        {
+          "word": "1D",
+          "guess": "BBC"
+        },
+        {
+          "word": "2D",
+          "guess": "EVS"
+        },
+        {
+          "word": "3D",
+          "guess": "TORIES"
+        },
+        {
+          "word": "4A",
+          "guess": "PRICE"
+        },
+        {
+          "word": "5D",
+          "guess": "DRAPER"
+        },
+        {
+          "word": "6A",
+          "guess": "FARLEY"
+        },
+        {
+          "word": "7A",
+          "guess": "ENGLAND"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
