@@ -2,7 +2,7 @@ import json
 import os
 import subprocess
 import sys
-from datetime import UTC, datetime, timedelta, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from .candidates import candidates
@@ -24,7 +24,6 @@ CONFIG = {
     "model": os.getenv("CROSSWORD_MODEL", ""),
     "prompt": PROMPT,
 }
-IST = timezone(timedelta(hours=5, minutes=30))
 
 
 def split():
