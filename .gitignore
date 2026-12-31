@@ -11,3 +11,5 @@ sample_puzzle.json
 *.log
 *.pdf
 !docs/rationale.pdf
+
+*.bundle
